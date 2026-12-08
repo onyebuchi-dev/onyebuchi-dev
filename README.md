@@ -1,20 +1,12 @@
-#Hi, I'm Onyebuchi
+# Hi, I'm Onyebuchi
 
-### Software Engineering Student | Web Developer
+**Aspiring Software Engineer | Web Developer | Nigeria**
 
-Nigeria
+I build responsive websites and explore how technology can solve real-world problems.
 
-I build responsive websites and explore how technology can solve real-world problems. I'm passionate about software development, continuous learning, and creating useful digital experiences.
+## About Me
 
----
-
-## About
-
-I'm currently studying Software Engineering at Afe Babalola University.
-
-My interests include web development, software engineering, and building practical applications. I enjoy learning new technologies, working on projects, and strengthening my programming fundamentals.
-
-I'm currently focused on improving my JavaScript skills and becoming a well-rounded software developer.
+I'm studying Software Engineering at Afe Babalola University. I enjoy building practical applications, learning new technologies and strengthening my programming fundamentals.
 
 ## Technical Skills
 
@@ -22,38 +14,27 @@ I'm currently focused on improving my JavaScript skills and becoming a well-roun
 |---|---|
 | Frontend | HTML5, CSS3, JavaScript |
 | Version Control | Git, GitHub |
-| Development Tools | Visual Studio Code |
+| Tools | Visual Studio Code |
 
-## Featured Project
+## Projects
 
 ### Jophil Tools and Machineries W.A. L.T.D.
 
-A business website built for a tools and machinery company based in Onitsha, Nigeria.
+A business website for a tools and machinery company in Onitsha.
 
-**Technologies:** HTML, CSS, JavaScript
+![Screenshot of the Jophil Tools website](jophil.png)
 
-**Features**
-- Responsive design
-- Product showcase
-- Company information
-- Contact form
-- WhatsApp integration
+**Built with:** HTML, CSS, JavaScript
 
-[View Source Code](https://github.com/onyebuchi-dev/jophil-tools-website)
+[Live Demo](https://jophil-tools-machineries.netlify.app/) | [Source Code](https://github.com/onyebuchi-dev/jophil-tools-website)
 
 ## Current Focus
 
 - Strengthening JavaScript fundamentals
-- Improving frontend development skills
 - Learning software engineering best practices
-- Building practical web applications
+- Building more practical web applications
 
 ## Contact
 
-**Email:** ahanonuonyebuchi101@gmail.com
-
-**GitHub:** [@onyebuchi-dev](https://github.com/onyebuchi-dev)
-
----
-
-*Building skills through practice and continuous improvement.*
+- Email: [ahanonuonyebuchi101@gmail.com](mailto:ahanonuonyebuchi101@gmail.com)
+- GitHub: [@onyebuchi-dev](https://github.com/onyebuchi-dev)
