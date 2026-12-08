@@ -1,54 +1,42 @@
-# Hi 👋, I'm Onyebuchi
+# John
 
-💻 Aspiring JavaScript Developer  
-📍 Nigeria  
-🚀 Focused on building real-world web applications  
+**Software Engineering Student · Aspiring Developer**
 
----
+I'm interested in building things with code, understanding how technology works, and turning ideas into practical solutions.
 
-## 👨‍💻 About Me
-
-I am a dedicated and self-driven developer with a strong passion for JavaScript and web development. I enjoy turning ideas into functional and user-friendly applications.
-
-I am currently improving my skills by building projects, learning modern development practices, and solving coding challenges consistently.
+Currently learning, experimenting, and improving my skills in software development.
 
 ---
 
-## 🛠️ Tech Stack
+### Technical Skills
 
-- JavaScript  
-- HTML5  
-- CSS3  
-- Git & GitHub  
+- JavaScript
+- HTML5
+- CSS3
+- Git
+- GitHub
 
----
+### Featured Project
 
-## 🚀 Projects
+**Jophil Tools and Machineries W.A. L.T.D.**
 
-- 📝 [To-Do List App](https://github.com/YOUR_USERNAME/todo-list-app)  
-- 🧮 [Calculator](https://github.com/YOUR_USERNAME/calculator-app)  
-- ❓ [Quiz App](https://github.com/YOUR_USERNAME/quiz-app)  
+A website I developed for a tools and machinery business.
 
----
+- Responsive design
+- Product showcase
+- Company information
+- WhatsApp integration
 
-## 🎯 Goals
-
-- Grow into a professional developer  
-- Build impactful and scalable applications  
-- Work remotely and gain real-world experience  
+[Explore the project](https://github.com/onyebuchi-dev/jophil-tools-website)
 
 ---
 
-## 📈 GitHub Stats
+### My Journey
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=onyebuchi-devE&show_icons=true&theme=radical)
+I'm currently studying Software Engineering and working towards becoming a well-rounded developer.
 
----
+I believe in learning by building, understanding the fundamentals, and improving with every project.
 
-## 🤝 Contact
+### Contact
 
-📧 ahanonuonyebuchi101@gmail.com  
-
----
-
-⭐ Thanks for visiting my profile!
+**Email:** ahanonuonyebuchi101@gmail.com
