@@ -1,3 +1,4 @@
+<img width="1894" height="782" alt="jophil png" src="https://github.com/user-attachments/assets/2a6d11ed-d848-4b26-aede-0efa83229f22" />
 # Hi, I'm Onyebuchi
 
 **Aspiring Software Engineer | Web Developer | Nigeria**
