@@ -1,4 +1,3 @@
-<img width="1894" height="782" alt="jophil png" src="https://github.com/user-attachments/assets/2a6d11ed-d848-4b26-aede-0efa83229f22" />
 # Hi, I'm Onyebuchi
 
 **Aspiring Software Engineer | Web Developer | Nigeria**
@@ -23,7 +22,7 @@ I'm studying Software Engineering at Afe Babalola University. I enjoy building p
 
 A business website for a tools and machinery company in Onitsha.
 
-![Screenshot of the Jophil Tools website](jophil.png)
+<img width="1894" height="782" alt="Screenshot of the Jophil Tools website" src="https://github.com/user-attachments/assets/2a6d11ed-d848-4b26-aede-0efa83229f22" />
 
 **Built with:** HTML, CSS, JavaScript
 
