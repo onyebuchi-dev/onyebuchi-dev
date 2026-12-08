@@ -1,42 +1,59 @@
-# John
+#Hi, I'm Onyebuchi
 
-**Software Engineering Student · Aspiring Developer**
+### Software Engineering Student | Web Developer
 
-I'm interested in building things with code, understanding how technology works, and turning ideas into practical solutions.
+Nigeria
 
-Currently learning, experimenting, and improving my skills in software development.
+I build responsive websites and explore how technology can solve real-world problems. I'm passionate about software development, continuous learning, and creating useful digital experiences.
 
 ---
 
-### Technical Skills
+## About
 
-- JavaScript
-- HTML5
-- CSS3
-- Git
-- GitHub
+I'm currently studying Software Engineering at Afe Babalola University.
 
-### Featured Project
+My interests include web development, software engineering, and building practical applications. I enjoy learning new technologies, working on projects, and strengthening my programming fundamentals.
 
-**Jophil Tools and Machineries W.A. L.T.D.**
+I'm currently focused on improving my JavaScript skills and becoming a well-rounded software developer.
 
-A website I developed for a tools and machinery business.
+## Technical Skills
 
+| Category | Technologies |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript |
+| Version Control | Git, GitHub |
+| Development Tools | Visual Studio Code |
+
+## Featured Project
+
+### Jophil Tools and Machineries W.A. L.T.D.
+
+A business website built for a tools and machinery company based in Onitsha, Nigeria.
+
+**Technologies:** HTML, CSS, JavaScript
+
+**Features**
 - Responsive design
 - Product showcase
 - Company information
+- Contact form
 - WhatsApp integration
 
-[Explore the project](https://github.com/onyebuchi-dev/jophil-tools-website)
+[View Source Code](https://github.com/onyebuchi-dev/jophil-tools-website)
+
+## Current Focus
+
+- Strengthening JavaScript fundamentals
+- Improving frontend development skills
+- Learning software engineering best practices
+- Building practical web applications
+
+## Contact
+
+**Email:** ahanonuonyebuchi101@gmail.com
+
+**GitHub:** [@onyebuchi-dev](https://github.com/onyebuchi-dev)
 
 ---
 
-### My Journey
-
-I'm currently studying Software Engineering and working towards becoming a well-rounded developer.
-
-I believe in learning by building, understanding the fundamentals, and improving with every project.
-
-### Contact
-
-**Email:** ahanonuonyebuchi101@gmail.com
+*Building skills through practice and continuous improvement.*
