@@ -1,3 +1,6 @@
+<p align="center">
+<img width="2048" height="768" alt="github-banner png" src="https://github.com/user-attachments/assets/d48c4650-a6fe-4a41-b4f5-f5111d7815df" />
+
 # Hi, I'm Onyebuchi
 
 **Aspiring Software Engineer | Web Developer | Nigeria**
